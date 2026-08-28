@@ -309,6 +309,8 @@ For a keystore-to-runner walkthrough (keys, env vars, harness commands, and manu
 
 For additional commands, advanced configurations, and complete CLI usage, see the [official CLI reference](https://docs.tangle.tools/developers/cli/reference).
 
+## Workflow
+
 ## 📮 Support
 
 For support or inquiries:
