@@ -160,7 +160,7 @@ brew install openssl cmake
 
 You can install the [Tangle] CLI in two ways:
 
-#### 🚩 **Option 1: Install Script (recommended)**
+#### 🚩 **Option 1: Install Script (recommmended)**
 
 Install the latest stable version of `cargo-tangle` using the installation script:
 
@@ -311,7 +311,7 @@ For additional commands, advanced configurations, and complete CLI usage, see th
 
 ## 📮 Support
 
-For support or inquiries:
+For support or inquieries:
 - **Issues:** Report bugs or request features via GitHub Issues.
 - **Discussions:** Engage with the community in GitHub Discussions.
 - For real-time assistance and announcements:
